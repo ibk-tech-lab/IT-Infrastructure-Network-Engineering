@@ -40,7 +40,7 @@ I am developing the skills required to support, configure, administer, secure, a
 
 I distinguish between technologies I have used, topics I am currently learning, and future learning targets. This portfolio will be updated as I gain and demonstrate experience.
 
-## Featured Learning Portfolio
+## Featured Portfolio Projects
 
 ### 01 — Ubuntu Server Administration
 A practical lab documenting the setup and administration of an Ubuntu Server virtual machine using Oracle VirtualBox.
@@ -49,6 +49,13 @@ A practical lab documenting the setup and administration of an Ubuntu Server vir
 - [Installation lab record](./01-Ubuntu-Server-Administration/Installation/virtualbox-ubuntu-server-installation.md)
 - [Class 1 — Linux Architecture](./01-Ubuntu-Server-Administration/Lessons/Class-01-Linux-Architecture.md)
 - [Class 2 — Terminal Navigation](./01-Ubuntu-Server-Administration/Lessons/Class-02-Terminal-Navigation.md)
+
+### 02 — Small Business Enterprise Network (Cisco Packet Tracer)
+A VLAN-segmented enterprise network lab featuring router-on-a-stick, DHCP, internal DNS/HTTP, extended ACLs, switch port security, and SSH management.
+
+- [Project overview and topology](./02-Small-Business-Enterprise-Network/README.md)
+- [Configuration reference](./02-Small-Business-Enterprise-Network/CONFIGURATION.md)
+- [Validation and troubleshooting checklist](./02-Small-Business-Enterprise-Network/VALIDATION.md)
 
 ## How I Document Practical Work
 
